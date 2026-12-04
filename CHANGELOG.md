@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.5](https://github.com/hairyhenderson/tplink-ddm-exporter/compare/v0.2.4...v0.2.5) (2026-12-04)
+
+
+### Dependencies
+
+* **github-actions:** update registry:3 docker digest to 29172d0 ([#93](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/93)) ([9d531c9](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/9d531c917ad1b18f5ede0e2220121f296a177a34))
+* **github-actions:** update registry:3 docker digest to 3d683d3 ([#91](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/91)) ([cfa681d](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/cfa681d938f329bb45d3365eb3d2b4c8eff8a9e7))
+
 ## [0.2.4](https://github.com/hairyhenderson/tplink-ddm-exporter/compare/v0.2.3...v0.2.4) (2026-11-25)
 
 
