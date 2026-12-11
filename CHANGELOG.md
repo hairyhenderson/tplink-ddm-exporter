@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.2.5](https://github.com/hairyhenderson/tplink-ddm-exporter/compare/v0.2.4...v0.2.5) (2026-12-11)
+
+
+### Dependencies
+
+* **dockerfile:** update alpine docker tag to v3.25 ([#99](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/99)) ([f54a01e](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/f54a01ed1adbf78c74197b9e0b449c444476f3c7))
+* **github-actions:** update googleapis/release-please-action digest to 21a2b05 ([#94](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/94)) ([ad254ce](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/ad254cecce934a986ac8e2844a8ea1328885493e))
+* **github-actions:** update googleapis/release-please-action digest to 668c1de ([#95](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/95)) ([0ada81e](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/0ada81ea8fd7fdec1c9fe0d89f0fa30875aa899c))
+* **github-actions:** update registry:3 docker digest to 29172d0 ([#93](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/93)) ([9d531c9](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/9d531c917ad1b18f5ede0e2220121f296a177a34))
+* **github-actions:** update registry:3 docker digest to 3d683d3 ([#91](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/91)) ([cfa681d](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/cfa681d938f329bb45d3365eb3d2b4c8eff8a9e7))
+* **github-actions:** update registry:3 docker digest to 66d7869 ([#96](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/96)) ([95b1ed4](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/95b1ed46715c6db4f7b0c32a148c03bcbe9edac7))
+* **gomod:** update go toolchain directive to v1.27.5 [security] ([#97](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/97)) ([67898b6](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/67898b6707ee2767eed85c3a2950408f06aca741))
+* **gomod:** update module golang.org/x/net to v0.64.0 [security] ([#98](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/98)) ([a638f0d](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/a638f0df60b3a80b251ab84d130b7d6faf4331bf))
+* **gomod:** update opentelemetry-go monorepo to v1.48.0 ([#100](https://github.com/hairyhenderson/tplink-ddm-exporter/issues/100)) ([64cd0e7](https://github.com/hairyhenderson/tplink-ddm-exporter/commit/64cd0e73b1dbe71d86aaacd545d75be106d34b08))
+
 ## [0.2.4](https://github.com/hairyhenderson/tplink-ddm-exporter/compare/v0.2.3...v0.2.4) (2026-11-25)
 
 
